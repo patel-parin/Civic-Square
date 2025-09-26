@@ -2,41 +2,83 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+/* Civic Issue Reporting Platform Design System 
+Professional, trustworthy, government-ready design with civic colors and modern aesthetics.
 All colors MUST be HSL.
 */
 
 @layer base {
   :root {
+    /* Base colors - Clean whites and sophisticated grays */
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
+    --foreground: 215 25% 27%;
 
+    /* Card system - Elevated surfaces with subtle shadows */
     --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --card-foreground: 215 25% 27%;
 
+    /* Popover system */
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
+    --popover-foreground: 215 25% 27%;
 
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
+    /* Civic primary - Professional government blue */
+    --primary: 214 84% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 214 84% 52%;
+    --primary-light: 214 84% 96%;
 
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
+    /* Secondary - Trustworthy navy */
+    --secondary: 215 28% 17%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 215 28% 96%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    /* Success/Trust - Civic green for positive actions */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-light: 142 71% 96%;
 
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    /* Warning - Attention orange */
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-light: 38 92% 96%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 210 40% 98%;
+    /* Muted tones - Subtle backgrounds */
+    --muted: 215 16% 97%;
+    --muted-foreground: 215 16% 46%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
+    /* Accent - Warm civic accent */
+    --accent: 197 86% 54%;
+    --accent-foreground: 0 0% 100%;
+    --accent-light: 197 86% 96%;
 
-    --radius: 0.5rem;
+    /* Destructive - Error red */
+    --destructive: 0 73% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Borders and inputs */
+    --border: 215 16% 91%;
+    --input: 215 16% 91%;
+    --ring: 214 84% 56%;
+
+    /* Design tokens */
+    --radius: 0.75rem;
+
+    /* Civic gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(214 84% 56%), hsl(197 86% 54%));
+    --gradient-secondary: linear-gradient(135deg, hsl(215 28% 17%), hsl(214 84% 56%));
+    --gradient-hero: linear-gradient(135deg, hsl(214 84% 56%) 0%, hsl(197 86% 54%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(215 16% 99%) 100%);
+
+    /* Shadows - Professional depth */
+    --shadow-sm: 0 1px 2px 0 hsl(215 25% 27% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(215 25% 27% / 0.1), 0 2px 4px -1px hsl(215 25% 27% / 0.06);
+    --shadow-lg: 0 10px 15px -3px hsl(215 25% 27% / 0.1), 0 4px 6px -2px hsl(215 25% 27% / 0.05);
+    --shadow-xl: 0 20px 25px -5px hsl(215 25% 27% / 0.1), 0 10px 10px -5px hsl(215 25% 27% / 0.04);
+
+    /* Animation durations */
+    --duration-fast: 0.15s;
+    --duration-normal: 0.3s;
+    --duration-slow: 0.5s;
 
     --sidebar-background: 0 0% 98%;
 
