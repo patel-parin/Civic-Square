@@ -32,11 +32,25 @@ const HeroSection = () => {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-              <Button variant="hero" size="lg" className="group">
+              <Button
+                variant="hero"
+                size="lg"
+                className="group"
+                onClick={() => {
+                  document.getElementById("report")?.scrollIntoView({ behavior: "smooth" });
+                }}
+              >
                 Report an Issue
                 <ArrowRight className="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" />
               </Button>
-              <Button variant="outline" size="lg" className="bg-white/10 border-white/20 text-white hover:bg-white/20 backdrop-blur-sm">
+              <Button
+                variant="outline"
+                size="lg"
+                className="bg-white/10 border-white/20 text-white hover:bg-white/20 backdrop-blur-sm"
+                onClick={() => {
+                  document.getElementById("track")?.scrollIntoView({ behavior: "smooth" });
+                }}
+              >
                 View Issue Map
               </Button>
             </div>
